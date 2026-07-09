@@ -1,0 +1,15 @@
+MEDICAL SPECIALTY:  ENT - Otolaryngology
+CATEGORY: Clinical Reports
+
+Number of reports: 96
+
+SAMPLE REPORT DESCRIPTIONS:
+
+-  The patient is having recurrent attacks of imbalance rather than true vertigo following the history of head trauma and loss of consciousness.  Symptoms are not accompanied by tinnitus or deafness. 
+  Keywords: ent - otolaryngology, tinnitus, deafness, imbalance, nystagmus, hypofunction, electronystagmography, vertigo, vestibular,
+
+-  Uvulopalatopharyngoplasty and tonsillectomy.   The patient with a history of obstructive sleep apnea who has been using CPAP, however, he was not tolerating used of the machine and requested a surgical procedure for correction of his apnea.
+  Keywords: ent - otolaryngology, endotracheal, metzenbaum, soft palate, obstructive sleep apnea, tonsillectomy, uvulopalatopharyngoplasty, obstructive, mucosa, uvula, palate,
+
+-  Bilateral tympanostomy with myringotomy tube placement.    The patient is a 1-year-old male with a history of chronic otitis media with effusion and conductive hearing loss refractory to outpatient medical therapy. 
+  Keywords: ent - otolaryngology, chronic otitis media with effusion, conductive hearing loss, bilateral tympanostomy, myringotomy tube placement, cortisporin otic drops, otitis media, tympanostomy, tympanic, mem

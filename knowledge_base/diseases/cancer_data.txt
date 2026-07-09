@@ -1,0 +1,10 @@
+DISEASE: Cancer
+CATEGORY: Healthcare Dataset
+
+Total patients with Cancer: 9227
+Average Age: 51.6 years
+Gender split: {'Male': 4625, 'Female': 4602}
+Common medications: ['Lipitor', 'Ibuprofen', 'Paracetamol']
+Admission types: {'Elective': 3148, 'Urgent': 3064, 'Emergency': 3015}
+Average billing: $25161.79
+Test results: {'Abnormal': 3118, 'Inconclusive': 3060, 'Normal': 3049}

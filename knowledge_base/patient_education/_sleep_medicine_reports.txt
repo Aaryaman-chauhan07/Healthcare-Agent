@@ -1,0 +1,15 @@
+MEDICAL SPECIALTY:  Sleep Medicine
+CATEGORY: Clinical Reports
+
+Number of reports: 20
+
+SAMPLE REPORT DESCRIPTIONS:
+
+-  EEG during wakefulness, drowsiness, and sleep with synchronous video monitoring demonstrated no evidence of focal or epileptogenic activity.
+  Keywords: sleep medicine, ekg artifact, video monitoring, wakefulness, drowsiness, eegNOTE,: Thesetranscribed medical transcription sample reports and examples are provided by various users andare for reference
+
+-  EEG during wakefulness and light sleep is abnormal with independent, positive sharp wave activity seen in both frontotemporal head regions, more predominant in the right frontotemporal region.
+  Keywords: sleep medicine, epileptogenic, wakefulness, eeg, frontotemporal, activityNOTE,: Thesetranscribed medical transcription sample reports and examples are provided by various users andare for reference pu
+
+-  The patient has a history of epilepsy and has also had non-epileptic events in the past.  Video EEG monitoring is performed to assess whether it is epileptic seizures or non-epileptic events.
+  Keywords: sleep medicine, non-epileptic events, temporal spike, eeg monitoring, video eeg, epilepsy, frequency, eeg, epileptic,

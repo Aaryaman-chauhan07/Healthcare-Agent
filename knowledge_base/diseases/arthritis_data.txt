@@ -1,0 +1,10 @@
+DISEASE: Arthritis
+CATEGORY: Healthcare Dataset
+
+Total patients with Arthritis: 9308
+Average Age: 51.6 years
+Gender split: {'Female': 4686, 'Male': 4622}
+Common medications: ['Aspirin', 'Paracetamol', 'Penicillin']
+Admission types: {'Urgent': 3117, 'Emergency': 3108, 'Elective': 3083}
+Average billing: $25497.33
+Test results: {'Abnormal': 3188, 'Inconclusive': 3088, 'Normal': 3032}

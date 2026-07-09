@@ -1,0 +1,10 @@
+DISEASE: Obesity
+CATEGORY: Healthcare Dataset
+
+Total patients with Obesity: 9231
+Average Age: 51.2 years
+Gender split: {'Female': 4622, 'Male': 4609}
+Common medications: ['Penicillin', 'Aspirin', 'Ibuprofen']
+Admission types: {'Emergency': 3126, 'Urgent': 3062, 'Elective': 3043}
+Average billing: $25805.97
+Test results: {'Abnormal': 3132, 'Normal': 3057, 'Inconclusive': 3042}

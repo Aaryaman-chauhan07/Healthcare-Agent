@@ -1,0 +1,15 @@
+MEDICAL SPECIALTY:  Discharge Summary
+CATEGORY: Clinical Reports
+
+Number of reports: 108
+
+SAMPLE REPORT DESCRIPTIONS:
+
+-  The patient was referred for outpatient skilled speech therapy, secondary to right hemisphere disorder, status post stroke.  The patient attended nine outpatient skilled speech therapy sessions.
+  Keywords: discharge summary, outpatient speech therapy, swallow evaluation, swallowing, skilled speech therapy, hemisphere disorder, speech therapy, speechNOTE,: Thesetranscribed medical transcription sample re
+
+-  Total abdominal hysterectomy (TAH).  Severe menometrorrhagia unresponsive to medical therapy, severe anemia, and symptomatic fibroid uterus.  
+  Keywords: discharge summary, adenomyosis, total abdominal hysterectomy, fibroid uterus, postoperative day, hemoglobin, hematocrit, therapy, menometrorrhagia, anemia, fibroid, uterus, tah, hysterectomy, abdomina
+
+-  Hispanic male patient was admitted because of enlarged prostate and symptoms of bladder neck obstruction.
+  Keywords: discharge summary, tur, bun, cystourethroscopy, difficulty voiding, bladder neck obstruction, creatinine, cysto, enlarged prostate, transurethral resection of prostate, urinary stream, bladder neck, n

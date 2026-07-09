@@ -1,0 +1,15 @@
+MEDICAL SPECIALTY:  Nephrology
+CATEGORY: Clinical Reports
+
+Number of reports: 81
+
+SAMPLE REPORT DESCRIPTIONS:
+
+-  Bilateral renal ultrasound.
+  Keywords: nephrology, bilateral renal ultrasound, postvoid residual, renal ultrasound, residual, kidneys, renal, ultrasound,
+
+-  Right shockwave lithotripsy, cystoscopy, and stent removal x2.
+  Keywords: nephrology, renal stone, stent removal, upj stone, shockwave lithotripsy, cystoscopy, stent, renal, shocks, upj, shockwave, lithotripsy, stone
+
+-  AP abdomen and ultrasound of kidney.
+  Keywords: nephrology, ureteral stricture, ap abdomen, bowel loops, calcified, calculi, double-j, echogenicity, hydronephrosis, kidney, left lower quadrant, obstruction, ostomy, perinephric, renal, solid mass, s

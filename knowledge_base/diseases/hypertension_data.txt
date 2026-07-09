@@ -1,0 +1,10 @@
+DISEASE: Hypertension
+CATEGORY: Healthcare Dataset
+
+Total patients with Hypertension: 9245
+Average Age: 51.7 years
+Gender split: {'Male': 4633, 'Female': 4612}
+Common medications: ['Ibuprofen', 'Aspirin', 'Paracetamol']
+Admission types: {'Elective': 3221, 'Urgent': 3023, 'Emergency': 3001}
+Average billing: $25497.10
+Test results: {'Normal': 3142, 'Inconclusive': 3091, 'Abnormal': 3012}

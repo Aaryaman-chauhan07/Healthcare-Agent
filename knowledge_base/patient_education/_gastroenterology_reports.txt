@@ -1,0 +1,15 @@
+MEDICAL SPECIALTY:  Gastroenterology
+CATEGORY: Clinical Reports
+
+Number of reports: 222
+
+SAMPLE REPORT DESCRIPTIONS:
+
+-  This is a pleasant 50-year-old female who has undergone an APR secondary to refractory ulcerative colitis.  Overall, her quality of life has significantly improved since she had her APR.  She is functioning well with her ileostomy. 
+  Keywords: gastroenterology, perineal wound, wound infection, wound, wound check, ulcerative colitis, apr, ileostomyNOTE
+
+-  Upper endoscopy with foreign body removal (Penny in proximal esophagus).
+  Keywords: gastroenterology, upper endoscopy, endoscopy, endoscopy suite, esophagus, foreign body, foreign body removal, esophageal foreign body, stomach,
+
+-  Umbilical hernia repair. A standard curvilinear umbilical incision was made, and dissection was carried down to the hernia sac using a combination of Metzenbaum scissors and Bovie electrocautery.  
+  Keywords: gastroenterology, fascial defect, umbilical hernia repair, curvilinear umbilical, hernia sac, metzenbaum scissors, umbilical hernia, bovie electrocautery, electrocautery, hernia, incision, umbilical,

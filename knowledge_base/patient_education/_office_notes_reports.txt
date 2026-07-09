@@ -1,0 +1,15 @@
+MEDICAL SPECIALTY:  Office Notes
+CATEGORY: Clinical Reports
+
+Number of reports: 48
+
+SAMPLE REPORT DESCRIPTIONS:
+
+-  The patient was originally hospitalized secondary to dizziness and disequilibrium.  Extensive workup during her first hospitalization was all negative, but a prominent feature was her very blunted affect and real anhedonia.
+  Keywords: office notes, orthostatic hypotension, bradycardia, basal cell ganglia cerebrovascular event, renal osteodystrophy, dizziness, disequilibrium, telemetry monitoring, 
+
+-  Small office note on premature retina and vitreous.
+  Keywords: office notes, eye ocular, premature retina, pupils, periphery, premature, vitreous, retina, eye,
+
+-  Right hand laceration x3, repaired.
+  Keywords: office notes, accutane, hand laceration, laceration, hand, 

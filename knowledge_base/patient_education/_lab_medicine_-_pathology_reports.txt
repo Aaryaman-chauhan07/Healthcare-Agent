@@ -1,0 +1,15 @@
+MEDICAL SPECIALTY:  Lab Medicine - Pathology
+CATEGORY: Clinical Reports
+
+Number of reports: 8
+
+SAMPLE REPORT DESCRIPTIONS:
+
+-  Specimen - Lung, left lower lobe resection.  Sarcomatoid carcinoma with areas of pleomorphic/giant cell carcinoma and spindle cell carcinoma.  The tumor closely approaches the pleural surface but does not invade the pleura.
+  Keywords: lab medicine - pathology, cytokeratin-20, hmb-45, melanoma, spindle cell carcinoma, tumor cells, carcinoma, immunohistochemical, lung, cytokeratin, sarcomatoid, spindle, pleural, cell, tumor,
+
+-  Prostate adenocarcinoma and erectile dysfunction - Pathology report.
+  Keywords: lab medicine - pathology, pelvic obturator node, erectile dysfunction, seminal vesicle, prostate, lymph node, specimen, section, adenocarcinoma of prostate, pelvic obturator, tumor, lymph, node, speci
+
+-  Specimen labeled "right ovarian cyst" is received fresh for frozen section.
+  Keywords: lab medicine - pathology, right ovarian cyst, specimen, ovarian cyst, frozen section, ovarian, frozen, sectionNOTE,: Thesetranscribed medical transcription sample reports and examples are provided by 

@@ -1,0 +1,15 @@
+MEDICAL SPECIALTY:  Neurosurgery
+CATEGORY: Clinical Reports
+
+Number of reports: 94
+
+SAMPLE REPORT DESCRIPTIONS:
+
+-  A complex closure and debridement of wound.  The patient is a 26-year-old female with a long history of shunt and hydrocephalus presenting with a draining wound in the right upper quadrant, just below the costal margin that was lanced by General Surgery and resolved; however, it continued to drain.
+  Keywords: neurosurgery, debridement of wound, shunt, costal margin, cerebrospinal fluid, cerebrospinal, closure, debridement, hydrocephalus, surgery, draining, fistula, wound, 
+
+-  Placement of right new ventriculoperitoneal (VP) shunts Strata valve and to removal of right frontal Ommaya reservoir.
+  Keywords: neurosurgery, ommaya reservoir, frontal, strata valve, intraventricular hemorrhage, vp shunt, ventriculoperitoneal, hydrocephalus, 
+
+-  Endoscopic third ventriculostomy.
+  Keywords: neurosurgery, aqueductal stenosis, ventriculostomy, triventricular hydrocephalus, neuropen, endoscopic third ventriculostomy, endotracheal tube anesthesia, burr hole port, aqueductal,

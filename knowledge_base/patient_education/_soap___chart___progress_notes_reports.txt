@@ -1,0 +1,15 @@
+MEDICAL SPECIALTY:  SOAP / Chart / Progress Notes
+CATEGORY: Clinical Reports
+
+Number of reports: 165
+
+SAMPLE REPORT DESCRIPTIONS:
+
+-  The patient is a 67-year-old white female with a history of uterine papillary serous carcinoma who is status post 6 cycles of carboplatin and Taxol, is here today for followup. 
+  Keywords: soap / chart / progress notes, chemotherapy, uterine papillary serous carcinoma, oophorectomy, carboplatin, taxol, abdominal, uterine, papillary, carcinoma,
+
+-  This is a pleasant 50-year-old female who has undergone an APR secondary to refractory ulcerative colitis.  Overall, her quality of life has significantly improved since she had her APR.  She is functioning well with her ileostomy. 
+  Keywords: soap / chart / progress notes, perineal wound, wound infection, wound, wound check, ulcerative colitis, apr, ileostomyNOTE
+
+-  Followup on weight loss on phentermine.
+  Keywords: soap / chart / progress notes, followup, phentermine, plateau, weight, weight loss, weight loss on phentermine, loss

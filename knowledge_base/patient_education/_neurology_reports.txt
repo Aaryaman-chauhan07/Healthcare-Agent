@@ -1,0 +1,14 @@
+MEDICAL SPECIALTY:  Neurology
+CATEGORY: Clinical Reports
+
+Number of reports: 223
+
+SAMPLE REPORT DESCRIPTIONS:
+
+-  Cerebral Angiogram - moyamoya disease.
+
+-  EEG during wakefulness and light sleep is abnormal with independent, positive sharp wave activity seen in both frontotemporal head regions, more predominant in the right frontotemporal region.
+  Keywords: neurology, epileptogenic, wakefulness, eeg, frontotemporal, activityNOTE,: Thesetranscribed medical transcription sample reports and examples are provided by various users andare for reference purpose
+
+-  A pleasant gentleman with a history of Wilson's disease who has been treated with penicillamine.
+  Keywords: neurology, atrial enlargement, wilson's disease, penicillamine,

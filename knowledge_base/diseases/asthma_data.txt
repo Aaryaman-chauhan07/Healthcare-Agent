@@ -1,0 +1,10 @@
+DISEASE: Asthma
+CATEGORY: Healthcare Dataset
+
+Total patients with Asthma: 9185
+Average Age: 51.6 years
+Gender split: {'Male': 4632, 'Female': 4553}
+Common medications: ['Paracetamol', 'Penicillin', 'Ibuprofen']
+Admission types: {'Elective': 3102, 'Urgent': 3081, 'Emergency': 3002}
+Average billing: $25635.25
+Test results: {'Normal': 3147, 'Inconclusive': 3029, 'Abnormal': 3009}

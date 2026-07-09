@@ -1,0 +1,15 @@
+MEDICAL SPECIALTY:  Ophthalmology
+CATEGORY: Clinical Reports
+
+Number of reports: 83
+
+SAMPLE REPORT DESCRIPTIONS:
+
+-  This patient has undergone cataract surgery, and vision is reduced in the operated eye due to presence of a secondary capsular membrane.  The patient is being brought in for YAG capsular discission.
+  Keywords: ophthalmology, abraham capsulotomy, yag, yag laser capsulotomy, capsulotomy, laser, membrane, eye, capsular, 
+
+-  Combined closed vitrectomy with membrane peeling, fluid-air exchange, and endolaser, right eye.
+  Keywords: ophthalmology, vitreous hemorrhage, retinal detachment, combined closed vitrectomy, vitrectomy, membrane peeling, fluid-air exchange, endolaser, vitrectomy with membrane peeling, membrane, peeling, he
+
+-  Visually significant posterior capsule opacity, right eye.  YAG laser posterior capsulotomy, right eye.
+  Keywords: ophthalmology, capsule opacity, yag, ophthalmic, yag laser posterior capsulotomy, capsulotomy, opacity, laser, visually, eye, anesthesia 

@@ -1,0 +1,24 @@
+APPOINTMENT SCHEDULING GUIDELINES
+CATEGORY: Hospital Operations
+
+Total appointments analyzed: 110527
+Overall no-show rate: 20.2%
+
+APPOINTMENT BY WEEKDAY:
+  Wednesday: 25867 appointments
+  Tuesday: 25640 appointments
+  Monday: 22715 appointments
+  Friday: 19019 appointments
+  Thursday: 17247 appointments
+  Saturday: 39 appointments
+
+PATIENT AGE GROUPS:
+  Adult(19-40): 31817 patients
+  Middle-aged(41-60): 30081 patients
+  Child(0-18): 25327 patients
+  Senior(61+): 19762 patients
+
+CONDITION PREVALENCE IN APPOINTMENT DATA:
+  Hypertension: 21801 patients (19.7%)
+  Diabetes: 7943 patients (7.2%)
+  Alcoholism: 3360 patients (3.0%)

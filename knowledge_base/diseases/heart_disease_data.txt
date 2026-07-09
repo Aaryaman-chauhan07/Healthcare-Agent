@@ -1,0 +1,23 @@
+DISEASE: Heart Disease — Patient Data Analysis
+CATEGORY: Cardiovascular Disease
+
+DATASET SUMMARY:
+Total patients: 1025
+With heart disease: 526 (51.3%)
+Without heart disease: 499 (48.7%)
+
+KEY CLINICAL INDICATORS:
+Average Age: 54.4 years
+Average Resting BP: 131.6 mmHg
+Average Cholesterol: 246.0 mg/dL
+Average Max Heart Rate: 149.1 bpm
+
+CHEST PAIN TYPE DISTRIBUTION:
+  Typical Angina: 497 patients
+  Non-Anginal Pain: 284 patients
+  Atypical Angina: 167 patients
+  Asymptomatic: 77 patients
+
+GENDER DISTRIBUTION:
+  Male: 713 patients
+  Female: 312 patients

@@ -1,0 +1,15 @@
+MEDICAL SPECIALTY:  Cardiovascular / Pulmonary
+CATEGORY: Clinical Reports
+
+Number of reports: 369
+
+SAMPLE REPORT DESCRIPTIONS:
+
+-  2-D M-Mode. Doppler.  
+  Keywords: cardiovascular / pulmonary, 2-d m-mode, doppler, aortic valve, atrial enlargement, diastolic function, ejection fraction, mitral, mitral valve, pericardial effusion, pulmonary valve, regurgitation, sy
+
+-  2-D Echocardiogram
+  Keywords: cardiovascular / pulmonary, 2-d, doppler, echocardiogram, annular, aortic root, aortic valve, atrial, atrium, calcification, cavity, ejection fraction, mitral, obliteration, outflow, regurgitation, re
+
+-  2-D Echocardiogram
+  Keywords: cardiovascular / pulmonary, 2-d echocardiogram, cardiac function, doppler, echocardiogram, multiple views, aortic valve, coronary arteries, descending aorta, great vessels, heart, hypertrophy, interat

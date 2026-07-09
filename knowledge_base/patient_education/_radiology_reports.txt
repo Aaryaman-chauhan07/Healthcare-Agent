@@ -1,0 +1,14 @@
+MEDICAL SPECIALTY:  Radiology
+CATEGORY: Clinical Reports
+
+Number of reports: 271
+
+SAMPLE REPORT DESCRIPTIONS:
+
+-  Ultrasound examination of the scrotum due to scrotal pain.  Duplex and color flow imaging as well as real time gray-scale imaging of the scrotum and testicles was performed. 
+  Keywords: radiology, scrotal pain, epididymis, torsion, ultrasound examination, intratesticular masses, ultrasound, scrotal, testicles, scrotum,
+
+-  X-RAY of the soft tissues of the neck.
+  Keywords: radiology, swelling, soft tissues, ultrasound, tonsils, adenoids, osseous structures, epiglottis, aryepiglottic folds, frontal and lateral, normal caliber, frontal, asymmetry, 
+
+-  This is a 24-year-old pregnant patient to evaluate fetal weight and placental grade.

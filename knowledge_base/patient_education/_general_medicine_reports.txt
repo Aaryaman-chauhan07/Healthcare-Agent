@@ -1,0 +1,15 @@
+MEDICAL SPECIALTY:  General Medicine
+CATEGORY: Clinical Reports
+
+Number of reports: 258
+
+SAMPLE REPORT DESCRIPTIONS:
+
+-  The patient is a 17-year-old female, who presents to the emergency room with foreign body and airway compromise and was taken to the operating room.  She was intubated and fishbone.
+  Keywords: general medicine, diabetes, hypertension, asthma, cholecystectomy, fishbone, foreign body, airway compromise, airway,
+
+-  This 68-year-old man presents to the emergency department for three days of cough, claims that he has brought up some green and grayish sputum.  He says he does not feel short of breath.  He denies any fever or chills.
+  Keywords: general medicine, sputum, short of breath, fever, chills, copd, emphysema, viral respiratory illness, green and grayish sputum, viral syndrome, respiratory rate, cough syrup, cough, antibiotics, inhal
+
+-  Sore throat - Upper respiratory infection.
+  Keywords: general medicine, soap, uri, upper respiratory infection, water's view, congestion, light reflex, sore throat, respiratory, strep, infection,

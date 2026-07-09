@@ -1,0 +1,15 @@
+MEDICAL SPECIALTY:  Dentistry
+CATEGORY: Clinical Reports
+
+Number of reports: 27
+
+SAMPLE REPORT DESCRIPTIONS:
+
+-   Surgical removal of completely bony impacted teeth #1, #16, #17, and #32.  Completely bony impacted teeth #1, #16, #17, and #32.
+  Keywords: dentistry, intraoral, bony impacted teeth, throat pack, buccal aspect, saline solution, gut sutures, envelope flap, periosteal elevator,
+
+-  Patient has had multiple problems with his teeth due to extensive dental disease and has had many of his teeth pulled, now complains of new tooth pain to both upper and lower teeth on the left side for approximately three days..
+  Keywords: dentistry, odontalgi, multiple dental caries, dentist, dental disease, extensive dental disease, teeth pulled, lower teeth, cervical lymphadenopathy, dental caries, toothache, erythema, swelling, teet
+
+-  Extraction of teeth #2 and #19 and incision and drainage (I&D) of intraoral and extraoral of left mandibular dental abscess.
+  Keywords: dentistry, yankauer suction, orogastric tube, carious teeth, penrose drain, forceps extraction, dental abscess, incision, elevator, mandibular, dental, abscess, teeth, intraoral, extraction, drainage,

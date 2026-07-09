@@ -1,0 +1,10 @@
+DISEASE: Diabetes
+CATEGORY: Healthcare Dataset
+
+Total patients with Diabetes: 9304
+Average Age: 51.6 years
+Gender split: {'Male': 4653, 'Female': 4651}
+Common medications: ['Lipitor', 'Penicillin', 'Ibuprofen']
+Admission types: {'Urgent': 3229, 'Elective': 3058, 'Emergency': 3017}
+Average billing: $25638.41
+Test results: {'Abnormal': 3168, 'Normal': 3090, 'Inconclusive': 3046}

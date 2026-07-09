@@ -1,0 +1,12 @@
+MEDICAL SPECIALTY:  Autopsy
+CATEGORY: Clinical Reports
+
+Number of reports: 7
+
+SAMPLE REPORT DESCRIPTIONS:
+
+-  The patient died of a pulmonary embolism, the underlying cause of which is currently undetermined.
+
+-  Autopsy of a white female who died of acute combined drug intoxication.
+
+-  Multiple sharp force injuries, involving chest and abdomen, multiple incised-stab wounds of the neck, and multiple incised or cutting wounds.

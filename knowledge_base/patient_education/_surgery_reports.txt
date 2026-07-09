@@ -1,0 +1,15 @@
+MEDICAL SPECIALTY:  Surgery
+CATEGORY: Clinical Reports
+
+Number of reports: 1085
+
+SAMPLE REPORT DESCRIPTIONS:
+
+-  Austin & Youngswick bunionectomy with Biopro implant.  Screw fixation, left foot.
+  Keywords: surgery, hallux rigidus, metatarsal, youngswick, bunionectomy, screw fixation, ankle tourniquet, metatarsophalangeal joint, biopro implant, proximal phalanx, foot, austin, anesthesia, osteotomy, screw
+
+-  This patient has undergone cataract surgery, and vision is reduced in the operated eye due to presence of a secondary capsular membrane.  The patient is being brought in for YAG capsular discission.
+  Keywords: surgery, abraham capsulotomy, yag, yag laser capsulotomy, capsulotomy, laser, membrane, eye, capsular, 
+
+-  Youngswick osteotomy with internal screw fixation of the first right metatarsophalangeal joint of the right foot.
+  Keywords: surgery, hallux limitus deformity, metatarsophalangeal joint, plantar cut, youngswick osteotomy, dorsal cuts, ankle tourniquet, proximal phalanx, anesthesia, tourniquet, youngswick, phalanx, metatarso
